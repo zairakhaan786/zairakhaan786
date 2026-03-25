@@ -1,16 +1,41 @@
-## Hi there 👋
+## 👋 Hello, I'm Zaira Khan
 
-<!--
-**zairakhaan786/zairakhaan786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Student at UPES
+💻 Specialization: Data Science  
+🚀 Passionate about building innovative tech solutions in AI, Data Science & Software Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 📊 Interested in Data Science, AI & Analytics  
+- 💡 Love solving real-world problems using technology  
+- 🛠️ Skilled in: C, C++, Java, Python, SQL, MongoDB  
+- 📈 Currently exploring Machine Learning, Big Data & System Design  
+
+---
+
+## 🔧 Technologies & Tools
+- Languages: C, C++, Java, Python  
+- Databases: SQL, MongoDB  
+- Tools: Git, GitHub, Excel  
+
+---
+
+## 📌 Current Focus
+- Building impactful projects  
+- Improving DSA & problem-solving  
+- Working on AI-based real-world applications  
+
+---
+
+## 🌐 Connect With Me
+- 📸 Instagram: [@zairakh786](https://www.instagram.com/zairakh786/)
+- 💼 LinkedIn: [Zaira Khan](https://www.linkedin.com/in/zaira-khan-064678216/)
+
+---
+
+## ✨ Fun Fact
+I enjoy designing innovative projects, especially combining AI with fashion & real-world applications 💡
+
+---
+⭐️ Feel free to explore my repositories and connect with me!
