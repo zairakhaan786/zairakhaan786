@@ -9,13 +9,13 @@
 ## 👩‍💻 About Me
 - 📊 Interested in Data Science, AI & Analytics  
 - 💡 Love solving real-world problems using technology  
-- 🛠️ Skilled in: C, C++, Java, Python, SQL, MongoDB  
+- 🛠️ Skilled in: C, C++,  Python, SQL, MongoDB  
 - 📈 Currently exploring Machine Learning, Big Data & System Design  
 
 ---
 
 ## 🔧 Technologies & Tools
-- Languages: C, C++, Java, Python  
+- Languages: C, C++,  Python  
 - Databases: SQL, MongoDB  
 - Tools: Git, GitHub, Excel  
 
