@@ -1,19 +1,19 @@
 <div align="center">
 
-<!-- Purple 3D Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:a855f7&height=210&section=header&text=Zaira%20Khan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Zaira Khan Header" />
+<!-- Peach 3D Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:431407,50:ea580c,100:fdba74&height=210&section=header&text=Zaira%20Khan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Zaira Khan Header" />
 
-<!-- Animated Purple Typing Banner -->
+<!-- Animated Peach Typing Banner -->
 <a href="https://github.com/zairakhaan786">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Zaira!+Welcome+to+my+GitHub.;Building+Next.js%2C+FastAPI+%26+GenAI+systems.;Ex-IBM+%7C+B.Tech+CSE+(Data+Science)+%7C+Gurugram;Turning+ideas+into+fast%2C+real-world+software." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1000&color=FDBA74&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Zaira!+Welcome+to+my+GitHub.;Building+Next.js%2C+FastAPI+%26+GenAI+systems.;Ex-IBM+%7C+B.Tech+CSE+(Data+Science)+%7C+Gurugram;Turning+ideas+into+fast%2C+real-world+software." alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaira-khan-064678216/)
-[![Email](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaira.khan0304@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/zairakhaan786/Zaira)
-[![Live Demo](https://img.shields.io/badge/Live_App-6D28D9?style=for-the-badge&logo=railway&logoColor=white)](https://webapp-production-a6d1.up.railway.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-EA580C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaira-khan-064678216/)
+[![Email](https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaira.khan0304@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FB923C?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/zairakhaan786/Zaira)
+[![Live Demo](https://img.shields.io/badge/Live_App-F97316?style=for-the-badge&logo=railway&logoColor=white)](https://webapp-production-a6d1.up.railway.app)
 
 </div>
 
@@ -50,13 +50,13 @@ Right now, I'm open to **Software Engineer**, **Full-Stack**, and **AI/ML** role
 
 ---
 
-### Watch the Purple Snake Eat My Commits
+### Watch the Peach Snake Eat My Commits
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake.svg" />
-    <img alt="Purple GitHub Contribution Snake" src="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Peach GitHub Contribution Snake" src="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
@@ -65,11 +65,11 @@ Right now, I'm open to **Software Engineer**, **Full-Stack**, and **AI/ML** role
 ### GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zairakhaan786&show_icons=true&bg_color=140b29&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_color=6d28d9&border_radius=12" alt="GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=zairakhaan786&background=140b29&border=6d28d9&stroke=6d28d9&ring=a855f7&fire=c084fc&currStreakNum=ffffff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=c084fc&dates=a78bfa&border_radius=12" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zairakhaan786&show_icons=true&bg_color=1c100b&title_color=fdba74&icon_color=fb923c&text_color=ffedd5&border_color=ea580c&border_radius=12" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=zairakhaan786&background=1c100b&border=ea580c&stroke=ea580c&ring=fb923c&fire=fdba74&currStreakNum=ffffff&sideNums=ffedd5&currStreakLabel=fdba74&sideLabels=fdba74&dates=fed7aa&border_radius=12" alt="GitHub Streak" />
 </div>
 
 <br/>
 
-<!-- Purple 3D Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6d28d9,100:1e1b4b&height=110&section=footer" alt="Footer Wave" />
+<!-- Peach 3D Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:fdba74,50:ea580c,100:431407&height=110&section=footer" alt="Footer Wave" />
