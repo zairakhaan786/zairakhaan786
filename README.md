@@ -1,73 +1,75 @@
-# Zaira Khan
+<div align="center">
 
-**Full-Stack Software Engineer & Applied AI/GenAI Builder** — shipping production web platforms, RAG pipelines, and real-time computer vision systems.
-Targeting **Software Engineer**, **Full-Stack Developer**, and **AI/ML Engineer** roles (Immediate Joiner · Gurugram / Remote).
+<!-- Purple 3D Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:6d28d9,100:a855f7&height=210&section=header&text=Zaira%20Khan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Zaira Khan Header" />
 
-[LinkedIn](https://www.linkedin.com/in/zaira-khan-064678216/) · [Email](mailto:zaira.khan0304@gmail.com) · [Portfolio Repo](https://github.com/zairakhaan786/Zaira) · [Live App Demo](https://webapp-production-a6d1.up.railway.app)
+<!-- Animated Purple Typing Banner -->
+<a href="https://github.com/zairakhaan786">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Zaira!+Welcome+to+my+GitHub.;Building+Next.js%2C+FastAPI+%26+GenAI+systems.;Ex-IBM+%7C+B.Tech+CSE+(Data+Science)+%7C+Gurugram;Turning+ideas+into+fast%2C+real-world+software." alt="Typing SVG" />
+</a>
 
----
-
-### Explore by Role
-
-<details>
-<summary><b>For Recruiters — 30-Second Snapshot</b></summary>
 <br/>
 
-- **Experience & Education:** 1.3 years of corporate experience (Ex-IBM) · B.Tech CSE (Data Science), UPES Dehradun (2022–2026, CGPA 7.56).
-- **Availability:** Immediate Joiner, open to Software Engineering, Full-Stack, and GenAI/AI Engineering roles.
-- **Top 3 Shipped Projects:**
-  1. **AccessFlow** — Enterprise RBAC & access governance portal (Next.js 14, TypeScript, Prisma, Neon PostgreSQL, NextAuth, Vitest).
-  2. **AI Store Intelligence System** — Real-time CCTV retail analytics microservices (YOLOv8, ByteTrack, FastAPI, Docker, Streamlit).
-  3. **GenAI Banking Support Chatbot** — Grounded RAG assistant with session memory (LangChain, ChromaDB, FastAPI, AWS EC2).
-- **Contact:** `zaira.khan0304@gmail.com` · [linkedin.com/in/zaira-khan-064678216](https://www.linkedin.com/in/zaira-khan-064678216/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaira-khan-064678216/)
+[![Email](https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaira.khan0304@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/zairakhaan786/Zaira)
+[![Live Demo](https://img.shields.io/badge/Live_App-6D28D9?style=for-the-badge&logo=railway&logoColor=white)](https://webapp-production-a6d1.up.railway.app)
 
-</details>
+</div>
 
-<details>
-<summary><b>For Engineers — Architecture Deep Dives</b></summary>
+---
+
+### A Little About Me
+
+Hey, I'm **Zaira**. I'm a software and AI engineer based in Gurugram with 1.3 years of corporate experience (including my time at IBM) and a B.Tech in Computer Science (Data Science) from UPES.
+
+I enjoy building things that actually get used, whether that's a full-stack web platform with clean permissions, a RAG chatbot that remembers what you asked two messages ago, or a computer vision pipeline watching live retail feeds. I care a lot about making interfaces feel smooth and keeping backends simple and reliable.
+
+Right now, I'm open to **Software Engineer**, **Full-Stack**, and **AI/ML** roles, and I'm always happy to team up on interesting builds.
+
+---
+
+### Things I've Built Recently
+
+- **[AccessFlow](https://github.com/zairakhaan786/AccessFlow)** : An enterprise access management portal built with Next.js 14, TypeScript, Prisma, and Neon PostgreSQL, complete with role-based approvals, audit logs, and concurrency tests.
+- **[AI Store Intelligence](https://github.com/zairakhaan786/Store-Intelligence-System-for-a-retail-CCTV-analytics-)** : A real-time retail CCTV analytics system using YOLOv8, ByteTrack, FastAPI, Docker, and Streamlit to track dwell time, queue depth, and store heatmaps.
+- **[GenAI Banking Support Chatbot](https://github.com/zairakhaan786/GenAI-Banking-Support-Chatbot)** : A document-grounded banking assistant powered by ChromaDB, `all-MiniLM-L6-v2`, FastAPI, and conversation memory, deployed on AWS EC2.
+- **[Virtual Human Clone](https://github.com/zairakhaan786/Virtual-Human-Clone)** : An AI fashion platform that analyzes body type and skin tone and converts outfit prices across currencies in real time (React, Node.js, MongoDB, TensorFlow).
+- **[DermaAI](https://github.com/zairakhaan786/DermaAI)** : A deep learning skin condition classifier covering 9 conditions with severity grading and a live webcam scanner in Python and Flask.
+- **[Team Task Manager](https://github.com/zairakhaan786/WebApp)** : A role-based project and task tracker with JWT auth and overdue tracking, running live on [Railway](https://webapp-production-a6d1.up.railway.app).
+
+---
+
+### Tools & Stack I Work With
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,nextjs,react,tailwind,nodejs,express,fastapi,flask,postgres,mongodb,sqlite,prisma,docker,aws,pytorch,tensorflow,git,github&perline=7" alt="Tech Stack Icons" />
+
+</div>
+
+---
+
+### Watch the Purple Snake Eat My Commits
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake.svg" />
+    <img alt="Purple GitHub Contribution Snake" src="https://raw.githubusercontent.com/zairakhaan786/zairakhaan786/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=zairakhaan786&show_icons=true&bg_color=140b29&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_color=6d28d9&border_radius=12" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=zairakhaan786&background=140b29&border=6d28d9&stroke=6d28d9&ring=a855f7&fire=c084fc&currStreakNum=ffffff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=c084fc&dates=a78bfa&border_radius=12" alt="GitHub Streak" />
+</div>
+
 <br/>
 
-- **Decoupled Edge CV Pipeline (`Store-Intelligence-System`):** Splits YOLOv8 + ByteTrack inference from FastAPI telemetry ingestion (`POST /events/ingest`) and Streamlit polling so heavy GPU/CPU inference never blocks API responses.
-- **Stateful RAG with Pronoun Resolution (`GenAI-Banking-Support-Chatbot`):** Chunks PDF/TXT/DOCX docs (size `600`, overlap `80`), embeds with `all-MiniLM-L6-v2`, retrieves top-5 via ChromaDB cosine similarity, and resolves multi-turn pronouns before LLM generation.
-- **Server-Enforced Governance (`AccessFlow`):** Uses Next.js 14 App Router Server Actions, Zod validation, bcrypt + JWT NextAuth sessions, and Vitest suites covering state transitions and concurrency locks.
-
-</details>
-
-<details>
-<summary><b>For Builders & Peers — Currently Exploring</b></summary>
-<br/>
-
-- Multi-agent browser and workflow automation, evaluation harnesses for RAG systems, and low-latency inference serving.
-- Always open to collaborating on open-source AI tooling, full-stack developer products, and applied computer vision systems.
-
-</details>
-
----
-
-### Flagship Projects Matrix
-
-| Project | One-Line Impact | Core Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **AccessFlow** | Enterprise RBAC & multi-step access provisioning portal with real-time audit logs | Next.js 14, TypeScript, Prisma, Neon PostgreSQL, NextAuth, Vitest | [Code](https://github.com/zairakhaan786/AccessFlow) |
-| **AI Store Intelligence** | Real-time CCTV visitor tracking, dwell time, queue depth & anomaly analytics | YOLOv8, ByteTrack, FastAPI, Docker, PostgreSQL, Streamlit | [Code](https://github.com/zairakhaan786/Store-Intelligence-System-for-a-retail-CCTV-analytics-) · [Docs](https://github.com/zairakhaan786/Store-Intelligence-System-for-a-retail-CCTV-analytics-/blob/main/ARCHITECTURE.md) |
-| **GenAI Banking Chatbot** | Grounded banking support assistant with runtime PDF/DOCX indexing & memory | Python, FastAPI, ChromaDB, `all-MiniLM-L6-v2`, Docker, AWS EC2 | [Code](https://github.com/zairakhaan786/GenAI-Banking-Support-Chatbot) · [Arch](https://github.com/zairakhaan786/GenAI-Banking-Support-Chatbot/blob/main/ARCH_Diag.md) |
-| **Virtual Human Clone** | AI fashion intelligence platform with body/skin-tone analysis & multi-currency pricing | React (Vite), Node.js, Express, MongoDB, TensorFlow, OpenCV | [Code](https://github.com/zairakhaan786/Virtual-Human-Clone) |
-| **DermaAI** | 9-class skin condition classifier with severity grading & webcam scanner | Python, Flask, Deep Learning, OpenCV | [Code](https://github.com/zairakhaan786/DermaAI) |
-| **Team Task Manager** | Role-based project & task management app deployed on Railway | Node.js, Express, SQLite (`better-sqlite3`), JWT | [Code](https://github.com/zairakhaan786/WebApp) · [Live](https://webapp-production-a6d1.up.railway.app) |
-
----
-
-### Tech Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **AI & GenAI** | RAG Pipelines, LangChain, ChromaDB, Sentence-Transformers, PyTorch, YOLOv8, ByteTrack, TensorFlow, OpenCV, Pandas, spaCy |
-| **Backend & Cloud** | Python, FastAPI, Flask, Node.js, Express.js, Core Java, ASP.NET (C#), REST APIs, Docker, Docker Compose, AWS EC2, GitHub Actions |
-| **Frontend** | Next.js (App Router), React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, Streamlit |
-| **Databases & Testing** | PostgreSQL (Neon), MongoDB, SQLite, Prisma ORM, SQLAlchemy, Zod, Vitest |
-
----
-
-### Activity
-
-![Zaira's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zairakhaan786&show_icons=true&theme=transparent&hide_border=true)
+<!-- Purple 3D Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6d28d9,100:1e1b4b&height=110&section=footer" alt="Footer Wave" />
